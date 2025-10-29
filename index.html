@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>你的性格像哪种电脑硬件？</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>你的性格像哪种电脑硬件？</h1>
+            <p class="tagline">10道题揭示你的"硬件性格"</p>
+        </header>
+
+        <!-- 开始页面 -->
+        <div class="start-screen screen">
+            <div class="start-content">
+                <div class="start-header">
+                    <div class="start-icon">💻</div>
+                    <h2 class="start-title">发现你的硬件性格</h2>
+                </div>
+                <p class="start-subtitle">每个人都有独特的"硬件性格"</p>
+                <div class="start-description">
+                    <p>你是高效的CPU？稳定的主板？还是创意的显卡？</p>
+                    <p>通过简短有趣的问题，探索你的真实性格特质</p>
+                </div>
+                <div class="start-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10</span>
+                        <span class="stat-label">有趣问题</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">硬件类型</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">1</span>
+                        <span class="stat-label">分钟完成</span>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <div class="nickname-input-container">
+                        <input type="text" id="nickname-input" placeholder="请输入你的昵称" maxlength="20">
+                        <p id="nickname-error" class="error-text" style="display:none; color: #e74c3c; font-size: 0.8rem; margin-top: 0.5rem; text-align: center;"></p>
+                    </div>
+                    <button id="start-btn" class="btn btn-accent">开始测试</button>
+                </div>
+                <footer class="page-footer">
+                    <p class="footer-text">测试结果可能与实际不符，仅供参考</p>
+                    <p class="footer-text">作者：ZXG</p>
+                </footer>
+            </div>
+        </div>
+
+        <!-- 问题页面 -->
+        <div class="question-screen screen">
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="question-number" id="question-number">问题 1/10</div>
+            <div class="question-text" id="question-text"></div>
+            <div class="options" id="options-container"></div>
+        </div>
+
+        <!-- 结果页面 -->
+        <div class="result-screen screen">
+            <h2 class="result-title" id="result-title">你的硬件性格测试结果</h2>
+            <div class="result-summary" id="result-summary"></div>
+            
+            <div class="hardware-results" id="hardware-results"></div>
+            
+            <div class="btn-group">
+                <button id="share-btn" class="btn">保存结果截图</button>
+                <button id="restart-btn" class="btn btn-accent">重新测试</button>
+            </div>
+            <footer class="page-footer">
+                <p class="footer-text">测试结果可能与实际不符，仅供参考</p>
+                <p class="footer-text">作者：ZXG</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- 截图指南弹窗 -->
+    <div class="screenshot-guide" id="screenshot-guide">
+        <div class="guide-content">
+            <div class="guide-icon">📱</div>
+            <h3 class="guide-title">保存截图方法</h3>
+            <ul class="guide-steps">
+                <li><strong>iPhone:</strong> 同时按下电源键和音量+键</li>
+                <li><strong>安卓:</strong> 同时按下电源键和音量-键（或电源键+主页键）</li>
+                <li>截图后在相册中找到并保存</li>
+            </ul>
+            <button id="guide-close-btn" class="btn">知道了</button>
+        </div>
+    </div>
+
+    <!-- 加载提示 -->
+    <div class="loading" id="loading">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">正在处理...</p>
+        </div>
+    </div>
+
+    <!-- 引入外部JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
